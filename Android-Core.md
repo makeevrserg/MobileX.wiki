@@ -11,7 +11,7 @@ val ExampleHeaderViewHolder = sealedViewHolder(
         binding.tv.text = item.message
     }
 )
-}
+
 ```
 #### Item
 ```kotlin
@@ -25,7 +25,7 @@ val ExampleItemViewHolder = sealedViewHolder(
         binding.tvTitle.text = item.title
     }
 )
-}
+
 ```
 #### Adapter
 ```kotlin
