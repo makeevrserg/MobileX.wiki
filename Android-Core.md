@@ -37,7 +37,7 @@ class ExampleAdapter : IEasyAdapter<ExampleList, Int, ExampleList>(
 ```
 #### Sealed class
 ```kotlin
-abstract class ExampleList : IDiffItem<Int, ExampleList> {
+sealed class ExampleList : IDiffItem<Int, ExampleList> {
     override val instance: ExampleList
         get() = this
     override fun isEquals(newItem: IDiffItem<Int, ExampleList>): Boolean = this == newItem.instance
